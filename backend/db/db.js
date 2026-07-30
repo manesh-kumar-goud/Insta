@@ -1,7 +1,7 @@
 const mongoose = require('mongoose')
 async function connectDB(){
     try{
-       await  mongoose.connect('mongodb+srv://db123:db123@firstcluster.6yvoiuf.mongodb.net/abhinav')
+       await  mongoose.connect('')
         console.log(' db connection succesful')
     }
     catch(err){
