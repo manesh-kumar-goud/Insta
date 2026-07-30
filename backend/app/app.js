@@ -11,8 +11,8 @@ app.use(cors())
 const upload = multer({
     storage:multer.memoryStorage()
 })
-app.get('/',(req,res)=>{
-    res.send('namste')
+app.get('/feed',async (req,res)=>{
+      res.send(await model.find())
 })
 app.post('/',upload.single('image'), async (req,res)=>{
     console.log(req.body)
