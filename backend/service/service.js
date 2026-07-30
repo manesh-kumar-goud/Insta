@@ -1,6 +1,6 @@
 const imagekit = require('@imagekit/nodejs')
 const ImageKit = imagekit({
-    privateKey:'private_tug9ZxCRO5e2LxWq1yLx68Djjk8='
+    privateKey:''
 })
 async function Uploads(b){
     const result = await ImageKit.files.upload({
